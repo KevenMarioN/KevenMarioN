@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">Desenvolvedor com experiência sólida em backend com Golang e frontend com TypeScript/React.<br>Atuo construindo APIs, microsserviços, automações e sistemas de alta performance.<br>Curioso por natureza e movido por desafios técnicos.<br><br>Produzo projetos com foco em boas práticas, código limpo e arquitetura escalável.</p>
+<p align="left">Desenvolvedor backend com experiência sólida em Golang e frontend com TypeScript/React.<br>Atuo construindo APIs, microsserviços, automações e sistemas de alta performance.<br>Nos últimos tempos venho colocando IA para trabalhar de verdade: agentes, integrações com LLMs, automação de fluxos e ferramentas internas que rodam local.<br><br>Curioso por natureza e movido por desafios técnicos. Produzo projetos com foco em boas práticas, código limpo e arquitetura escalável.</p>
 
 ###
 
@@ -50,6 +50,8 @@
   <img src="https://skillicons.dev/icons?i=prometheus" height="40" alt="prometheus logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/ollama" height="40" alt="ollama logo"  />
 </div>
 
 ###
@@ -66,22 +68,32 @@
 
 ###
 
+<h1 align="left">Projects</h1>
+
+###
+
+- **[hop](https://github.com/KevenMarioN/hop)** — biblioteca Go resiliente para RabbitMQ: auto-reconnect, graceful shutdown e consumo de mensagens.
+- **[all-stars](https://github.com/KevenMarioN/all-stars)** — lógicas e utilitários em Go usados no dia a dia de desenvolvimento.
+- **[CleanArchGolang](https://github.com/KevenMarioN/CleanArchGolang)** — template de projeto em Go seguindo Clean Architecture.
+
+###
+
 <h1 align="left">Stats</h1>
 
 ###
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kevenmarion&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=gruvbox&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kevenmarion&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=gruvbox&hide_border=false&order=2" height="150" alt="languages graph"  />
-  <img src="https://streak-stats.demolab.com?user=kevenmarion&locale=en&mode=daily&theme=gruvbox&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=KevenMarioN&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=gruvbox&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=KevenMarioN&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=gruvbox&hide_border=false&order=2" height="150" alt="languages graph"  />
+  <img src="https://streak-stats.demolab.com?user=KevenMarioN&locale=en&mode=daily&theme=gruvbox&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
 </div>
 
 ###
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kevenmarion/kevenmarion/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kevenmarion/kevenmarion/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/kevenmarion/kevenmarion/output/pacman-contribution-graph.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KevenMarioN/KevenMarioN/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KevenMarioN/KevenMarioN/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/KevenMarioN/KevenMarioN/output/pacman-contribution-graph.svg">
 </picture>
 
 ###
@@ -94,13 +106,10 @@
   <a href="https://www.linkedin.com/in/keven-mario-backend-golang-typescript/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
   </a>
-  <a href="kevenmario" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="discord logo"  />
-  </a>
   <a href="https://www.youtube.com/@kevenmario" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/youtube/default.svg" width="52" height="40" alt="youtube logo"  />
   </a>
-  <a href="https://www.instagram.com/kevenmario__/?hl=af" target="_blank">
+  <a href="https://www.instagram.com/kevenmario__/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
   </a>
 </div>
