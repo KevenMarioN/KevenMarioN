@@ -12,6 +12,10 @@
 
 ###
 
+<p align="left">📫 Contato: <a href="mailto:kevenmario.n.r@gmail.com">kevenmario.n.r@gmail.com</a></p>
+
+###
+
 <h1 align="left">Projetos em destaque</h1>
 
 ###
@@ -35,6 +39,10 @@
 ###
 
 <h3 align="left">📌 Always learning and open to collaborating on projects and ideas.</h3>
+
+###
+
+<p align="left">📫 Contact: <a href="mailto:kevenmario.n.r@gmail.com">kevenmario.n.r@gmail.com</a></p>
 
 ###
 
