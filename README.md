@@ -1,3 +1,5 @@
+<p align="right"><a href="#english-version">🇺🇸 Read in English</a></p>
+
 <h1 align="left">About me</h1>
 
 ###
@@ -7,6 +9,42 @@
 ###
 
 <h3 align="left">📌 Em constante aprendizado e aberto a colaborar com projetos e ideias.</h3>
+
+###
+
+<h1 align="left">Projetos em destaque</h1>
+
+###
+
+- **[hop](https://github.com/KevenMarioN/hop)** — biblioteca Go resiliente para RabbitMQ: auto-reconnect, graceful shutdown e consumo de mensagens.
+- **[all-stars](https://github.com/KevenMarioN/all-stars)** — lógicas e utilitários em Go usados no dia a dia de desenvolvimento.
+- **[CleanArchGolang](https://github.com/KevenMarioN/CleanArchGolang)** — template de projeto em Go seguindo Clean Architecture.
+
+###
+
+<a id="english-version"></a>
+
+<h1 align="left">English Version</h1>
+
+###
+
+<h2 align="left">About me</h2>
+
+<p align="left">Backend engineer with solid experience in Go and TypeScript/React frontends.<br>I build APIs, microservices, automations and high-performance systems.<br>Lately I have been putting AI to work for real: agents, LLM integrations, workflow automation and local internal tooling.<br><br>Curious by nature and driven by technical challenges. I ship projects focused on best practices, clean code and scalable architecture.</p>
+
+###
+
+<h3 align="left">📌 Always learning and open to collaborating on projects and ideas.</h3>
+
+###
+
+<h2 align="left">Featured projects</h2>
+
+###
+
+- **[hop](https://github.com/KevenMarioN/hop)** — resilient Go library for RabbitMQ: auto-reconnect, graceful shutdown and message consumption.
+- **[all-stars](https://github.com/KevenMarioN/all-stars)** — Go utilities and patterns I use day to day.
+- **[CleanArchGolang](https://github.com/KevenMarioN/CleanArchGolang)** — Go project template following Clean Architecture.
 
 ###
 
@@ -65,16 +103,6 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo"  />
 </div>
-
-###
-
-<h1 align="left">Projects</h1>
-
-###
-
-- **[hop](https://github.com/KevenMarioN/hop)** — biblioteca Go resiliente para RabbitMQ: auto-reconnect, graceful shutdown e consumo de mensagens.
-- **[all-stars](https://github.com/KevenMarioN/all-stars)** — lógicas e utilitários em Go usados no dia a dia de desenvolvimento.
-- **[CleanArchGolang](https://github.com/KevenMarioN/CleanArchGolang)** — template de projeto em Go seguindo Clean Architecture.
 
 ###
 
